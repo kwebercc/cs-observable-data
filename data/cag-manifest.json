@@ -1,6 +1,6 @@
 {
   "global_anomalies": {
-    "last_run": "2026-12-01T05:32:41.445Z",
+    "last_run": "2026-12-08T03:59:21.732Z",
     "end_year": 2026,
     "year_range": "1850-2026",
     "expected": 1344,
@@ -8,13 +8,12 @@
     "changed": 0,
     "failed": 0,
     "failures": [],
-    "status": "failed",
+    "status": "ok",
     "transient_failed": 0,
-    "error": "could not resolve a working end year",
-    "failing_since": "2026-12-01T05:32:41.445Z"
+    "error": "could not resolve a working end year"
   },
   "us_temperature": {
-    "last_run": "2026-12-01T05:32:41.445Z",
+    "last_run": "2026-12-08T03:59:21.732Z",
     "end_year": 2026,
     "year_range": "1900-2026",
     "expected": 2907,
@@ -22,13 +21,12 @@
     "changed": 0,
     "failed": 0,
     "failures": [],
-    "status": "failed",
+    "status": "ok",
     "transient_failed": 0,
-    "error": "could not resolve a working end year",
-    "failing_since": "2026-12-01T05:32:41.445Z"
+    "error": "could not resolve a working end year"
   },
   "us_precipitation": {
-    "last_run": "2026-12-01T05:32:41.445Z",
+    "last_run": "2026-12-08T03:59:21.732Z",
     "end_year": 2026,
     "year_range": "1900-2026",
     "expected": 969,
@@ -36,13 +34,12 @@
     "changed": 0,
     "failed": 0,
     "failures": [],
-    "status": "failed",
+    "status": "ok",
     "transient_failed": 0,
-    "error": "could not resolve a working end year",
-    "failing_since": "2026-12-01T05:32:41.445Z"
+    "error": "could not resolve a working end year"
   },
   "us_degree_days": {
-    "last_run": "2026-12-01T05:32:41.445Z",
+    "last_run": "2026-12-08T03:59:21.732Z",
     "end_year": 2026,
     "year_range": "1895-2026",
     "expected": 1862,
@@ -50,20 +47,14 @@
     "changed": 0,
     "failed": 0,
     "failures": [],
-    "status": "failed",
+    "status": "ok",
     "transient_failed": 0,
-    "error": "could not resolve a working end year",
-    "failing_since": "2026-12-01T05:32:41.445Z"
+    "error": "could not resolve a working end year"
   },
   "_meta": {
-    "generated": "2026-12-01T05:32:41.445Z",
+    "generated": "2026-12-08T03:59:21.732Z",
     "fail_after_days": 3,
-    "alerting": [
-      "global_anomalies",
-      "us_temperature",
-      "us_precipitation",
-      "us_degree_days"
-    ],
-    "alert": true
+    "alerting": [],
+    "alert": false
   }
 }
