@@ -1,0 +1,1 @@
+- **co2** (suspect): newest row is 70 days old (2026-10-01), limit 70
