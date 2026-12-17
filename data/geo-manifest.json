@@ -1,9 +1,9 @@
 {
   "usdm": {
     "url": "https://droughtmonitor.unl.edu/data/shapefiles_m/USDM_current_M.zip",
-    "last_checked": "2026-12-16T22:16:24.744Z",
-    "layer": "USDM_20261208.shp",
-    "valid_date": "2026-12-08",
+    "last_checked": "2026-12-17T19:11:07.494Z",
+    "layer": "USDM_20261215.shp",
+    "valid_date": "2026-12-15",
     "bbox": [
       -156.69,
       17.88,
@@ -11,16 +11,16 @@
       64.31
     ],
     "status": "ok",
-    "last_changed": "2026-12-11T07:12:58.378Z",
+    "last_changed": "2026-12-17T19:11:07.494Z",
     "features": 5,
-    "output_bytes": 207190,
-    "valid_label": "December 8, 2026",
-    "source_sha256": "b671ac97ead95b85fd770aefcb24415003ccc1381ac27422c6d24924f14cd3b0",
-    "cache_key": "7e7ab689d2756873e1656223540e017bead874a57b742ae15ff76a88562f23c0"
+    "output_bytes": 196169,
+    "valid_label": "December 15, 2026",
+    "source_sha256": "9001eddb3189fd5dc8fa461d46dfaebd362e03f8d9752b49745540bc3ffcb6bb",
+    "cache_key": "baa24ad88b3a54c1af885c0ff9edab40a25327a7c7fa1cd41259ea5e7b82f478"
   },
   "mdo": {
     "url": "https://ftp.cpc.ncep.noaa.gov/GIS/droughtlook/mdo_polygons_latest.zip",
-    "last_checked": "2026-12-16T22:16:24.744Z",
+    "last_checked": "2026-12-17T19:11:07.494Z",
     "layer": "DO_Merge_Clip.shp",
     "bbox": [
       -179.15,
@@ -49,7 +49,7 @@
   },
   "sdo": {
     "url": "https://ftp.cpc.ncep.noaa.gov/GIS/droughtlook/sdo_polygons_latest.zip",
-    "last_checked": "2026-12-16T22:16:24.744Z",
+    "last_checked": "2026-12-17T19:11:07.494Z",
     "layer": "DO_Merge_Clip.shp",
     "bbox": [
       -179.15,
@@ -58,11 +58,11 @@
       71.39
     ],
     "status": "ok",
-    "last_changed": "2026-12-01T04:51:07.765Z",
+    "last_changed": "2026-12-17T19:11:07.494Z",
     "features": 6,
-    "output_bytes": 890688,
-    "source_sha256": "7025aee9fe27a6fbd9f4a67cf0eb20b37ef64b44f950862fe3edde48a6e52653",
-    "cache_key": "6f847702f1cd5830ef9454d85ff9b3495168f0655179f9858e48dd8004b99d64",
+    "output_bytes": 886051,
+    "source_sha256": "04c0b36617c01b1435c02d4a8bf8d59c96eb2d7f7ea3c677d2c756906faf140d",
+    "cache_key": "6b655eecab4907c994050332e8101b977761d548dc80a036ad8e7e0d23844aa9",
     "properties": {
       "Outlook": "No_Drought",
       "FID_persis": 0,
@@ -70,14 +70,14 @@
       "FID_Remove": 0,
       "FID_dev": 0,
       "FID_Worsen": 0,
-      "Fcst_Date": "11/30/2026",
-      "Target": "February 28"
+      "Fcst_Date": "12/17/2026",
+      "Target": "March 31"
     },
-    "valid_raw": "February 28",
-    "valid_label": "December 2026-February 2027"
+    "valid_raw": "March 31",
+    "valid_label": "January-March 2027"
   },
   "_meta": {
-    "generated": "2026-12-16T22:16:24.744Z",
+    "generated": "2026-12-17T19:11:07.494Z",
     "fail_after_days": 3,
     "failing": [],
     "alerting": [],
