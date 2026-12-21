@@ -1,6 +1,6 @@
 {
   "global_anomalies": {
-    "last_run": "2026-12-15T11:51:01.632Z",
+    "last_run": "2026-12-21T22:23:20.975Z",
     "end_year": 2026,
     "year_range": "1850-2026",
     "expected": 1344,
@@ -13,7 +13,7 @@
     "error": "could not resolve a working end year"
   },
   "us_temperature": {
-    "last_run": "2026-12-15T11:51:01.632Z",
+    "last_run": "2026-12-21T22:23:20.975Z",
     "end_year": 2026,
     "year_range": "1900-2026",
     "expected": 2907,
@@ -26,7 +26,7 @@
     "error": "could not resolve a working end year"
   },
   "us_precipitation": {
-    "last_run": "2026-12-15T11:51:01.632Z",
+    "last_run": "2026-12-21T22:23:20.975Z",
     "end_year": 2026,
     "year_range": "1900-2026",
     "expected": 969,
@@ -39,7 +39,7 @@
     "error": "could not resolve a working end year"
   },
   "us_degree_days": {
-    "last_run": "2026-12-15T11:51:01.632Z",
+    "last_run": "2026-12-21T22:23:20.975Z",
     "end_year": 2026,
     "year_range": "1895-2026",
     "expected": 1862,
@@ -52,7 +52,7 @@
     "error": "could not resolve a working end year"
   },
   "_meta": {
-    "generated": "2026-12-15T11:51:01.632Z",
+    "generated": "2026-12-21T22:23:20.975Z",
     "fail_after_days": 3,
     "alerting": [],
     "alert": false
