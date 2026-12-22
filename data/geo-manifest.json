@@ -1,7 +1,7 @@
 {
   "usdm": {
     "url": "https://droughtmonitor.unl.edu/data/shapefiles_m/USDM_current_M.zip",
-    "last_checked": "2026-12-21T22:10:28.559Z",
+    "last_checked": "2026-12-22T20:29:06.665Z",
     "layer": "USDM_20261215.shp",
     "valid_date": "2026-12-15",
     "bbox": [
@@ -20,7 +20,7 @@
   },
   "mdo": {
     "url": "https://ftp.cpc.ncep.noaa.gov/GIS/droughtlook/mdo_polygons_latest.zip",
-    "last_checked": "2026-12-21T22:10:28.559Z",
+    "last_checked": "2026-12-22T20:29:06.665Z",
     "layer": "DO_Merge_Clip.shp",
     "bbox": [
       -179.15,
@@ -49,7 +49,7 @@
   },
   "sdo": {
     "url": "https://ftp.cpc.ncep.noaa.gov/GIS/droughtlook/sdo_polygons_latest.zip",
-    "last_checked": "2026-12-21T22:10:28.559Z",
+    "last_checked": "2026-12-22T20:29:06.665Z",
     "layer": "DO_Merge_Clip.shp",
     "bbox": [
       -179.15,
@@ -77,7 +77,7 @@
     "valid_label": "January-March 2027"
   },
   "_meta": {
-    "generated": "2026-12-21T22:10:28.559Z",
+    "generated": "2026-12-22T20:29:06.665Z",
     "fail_after_days": 3,
     "failing": [],
     "alerting": [],
