@@ -1,7 +1,7 @@
 {
   "usdm": {
     "url": "https://droughtmonitor.unl.edu/data/shapefiles_m/USDM_current_M.zip",
-    "last_checked": "2026-12-31T20:59:06.049Z",
+    "last_checked": "2027-01-01T21:25:02.210Z",
     "layer": "USDM_20261229.shp",
     "valid_date": "2026-12-29",
     "bbox": [
@@ -20,7 +20,7 @@
   },
   "mdo": {
     "url": "https://ftp.cpc.ncep.noaa.gov/GIS/droughtlook/mdo_polygons_latest.zip",
-    "last_checked": "2026-12-31T20:59:06.049Z",
+    "last_checked": "2027-01-01T21:25:02.210Z",
     "layer": "DO_Merge_Clip.shp",
     "bbox": [
       -179.15,
@@ -49,7 +49,7 @@
   },
   "sdo": {
     "url": "https://ftp.cpc.ncep.noaa.gov/GIS/droughtlook/sdo_polygons_latest.zip",
-    "last_checked": "2026-12-31T20:59:06.049Z",
+    "last_checked": "2027-01-01T21:25:02.210Z",
     "layer": "DO_Merge_Clip.shp",
     "bbox": [
       -179.15,
@@ -58,11 +58,11 @@
       71.39
     ],
     "status": "ok",
-    "last_changed": "2026-12-17T19:11:07.494Z",
+    "last_changed": "2027-01-01T21:25:02.210Z",
     "features": 6,
-    "output_bytes": 886051,
-    "source_sha256": "04c0b36617c01b1435c02d4a8bf8d59c96eb2d7f7ea3c677d2c756906faf140d",
-    "cache_key": "6b655eecab4907c994050332e8101b977761d548dc80a036ad8e7e0d23844aa9",
+    "output_bytes": 884588,
+    "source_sha256": "41cdb7a2b2f639d427e8df6c43ad385ccfb643be6f3a690ced7adb9826a24c89",
+    "cache_key": "55e416854e6e565704c414ff12ab29cf44d3c3690c2f8f85fa51f75940c5cd35",
     "properties": {
       "Outlook": "No_Drought",
       "FID_persis": 0,
@@ -70,14 +70,14 @@
       "FID_Remove": 0,
       "FID_dev": 0,
       "FID_Worsen": 0,
-      "Fcst_Date": "12/17/2026",
+      "Fcst_Date": "12/31/2026",
       "Target": "March 31"
     },
     "valid_raw": "March 31",
     "valid_label": "January-March 2027"
   },
   "_meta": {
-    "generated": "2026-12-31T20:59:06.049Z",
+    "generated": "2027-01-01T21:25:02.210Z",
     "fail_after_days": 3,
     "failing": [],
     "alerting": [],
